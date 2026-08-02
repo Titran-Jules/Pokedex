@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Press+Start+2P&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    /*--- Font ---*/
+    /* Title, pokemon name */
+    --font-display: "Space Grotesk", "General Sans", ui-sans-serif, system-ui, sans-serif;
+
+    /* Text */
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+    /* ID */
+    --font-pixel: "Press Start 2P", ui-monospace, monospace;
+
+    /*--- Rayon ---*/
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 28px;
+
+    /*--- Night mode ---*/
+    --color-bg: #0b0e14;
+    --color-bg-elevated: #12151f;
+    --color-surface: #171b26;
+    --color-surface-hover: #1d2230;
+    --color-border: #262c3b;
+    --color-border-strong: #333b4f;
+    
+    --color-text-primary: #f4f5f7;
+    --color-text-secondary: #a9afc0;
+    --color-text-muted: #6b7280;
+
+    /*--- Mark ---*/
+    --color-brand: #e3350d;
+    --color-brand-hover: #ff4a1f;
+
+    /*--- Type color ---*/
+    --color-type-normal: #a8a878;
+    --color-type-fire: #f08030;
+    --color-type-water: #6890f0;
+    --color-type-electric: #f8d030;
+    --color-type-grass: #78c850;
+    --color-type-ice: #98d8d8;
+    --color-type-fight: #c03028;
+    --color-type-poison: #a040a0;
+    --color-type-ground: #e0c068;
+    --color-type-fly: #a890f0;
+    --color-type-psychic: #f85888;
+    --color-type-bug: #a8b820;
+    --color-type-rock: #b8a038;
+    --color-type-ghost: #705898;
+    --color-type-dragon: #7038f8;
+}
+    
+/*--- light mode ---*/
+:root {
+    --color-bg: #f7f7f9;
+    --color-bg-elevated: #ffffff;
+    --color-surface: #ffffff;
+    --color-surface-hover: #f0f1f4;
+    --color-border: #e5e7eb;
+    --color-border-strong: #d1d5db;
+        
+    --color-text-primary: #14161c;
+    --color-text-secondary: #4b5060;
+    --color-text-muted: #8a8f9c;
+}
+
+/*--- .dark ---*/
+.dark {
+  --color-bg: #0b0e14;
+  --color-bg-elevated: #12151f;
+  --color-surface: #171b26;
+  --color-surface-hover: #1d2230;
+  --color-border: #262c3b;
+  --color-border-strong: #333b4f;
+ 
+  --color-text-primary: #f4f5f7;
+  --color-text-secondary: #a9afc0;
+  --color-text-muted: #6b7280;
+}

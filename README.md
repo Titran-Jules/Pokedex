@@ -1,0 +1,3 @@
+# POKEDEX
+
+GEN 1
