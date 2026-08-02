@@ -1,12 +1,8 @@
 import { useState } from 'react'
-
+import Header from './components/layout/Header'
 function App() {
   return (
-    <div className="flex h-screen items-center justify-center bg-gray-100">
-      <h1 className="text-3xl underline text-blue-600 font-display">
-        Tailwind v4 est prêt !
-      </h1>
-    </div>
+    <Header />
   )
 }
 
