@@ -83,89 +83,107 @@
 .bug {
     background: #92BC2C;
     box-shadow: 0 0 20px #92BC2C;
+    border-radius: 100%;
 }
 
 .dark {
     background: #595761;
     box-shadow: 0 0 20px #595761;
+    border-radius: 100%;
 }
 
 .dragon {
     background: #0C69C8;
     box-shadow: 0 0 20px #0C69C8;
+    border-radius: 100%;
 }
 
 .electric {
     background: #F2D94E;
     box-shadow: 0 0 20px #F2D94E;
+    border-radius: 100%;
 }
 
 .fire {
     background: #FBA54C;
     box-shadow: 0 0 20px #FBA54C;
+    border-radius: 100%;
 }
 
 .fairy {
     background: #EE90E6;
     box-shadow: 0 0 20px #EE90E6;
+    border-radius: 100%;
 }
 
 .fighting {
     background: #D3425F;
     box-shadow: 0 0 20px #D3425F;
+    border-radius: 100%;
 }
 
 .flying {
     background: #A1BBEC;
     box-shadow: 0 0 20px #A1BBEC;
+    border-radius: 100%;
 }
 
 .ghost {
     background: #5F6DBC;
     box-shadow: 0 0 20px #5F6DBC;
+    border-radius: 100%;
 }
 
 .grass {
     background: #5FBD58;
     box-shadow: 0 0 20px #5FBD58;
+    border-radius: 100%;
 }
 
 .ground {
     background: #DA7C4D;
     box-shadow: 0 0 20px #DA7C4D;
+    border-radius: 100%;
 }
 
 .ice {
     background: #75D0C1;
     box-shadow: 0 0 20px #75D0C1;
+    border-radius: 100%;
 }
 
 .normal {
     background: #A0A29F;
     box-shadow: 0 0 20px #A0A29F;
+    border-radius: 100%;
 }
 
 .poison {
     background: #B763CF;
     box-shadow: 0 0 20px #B763CF;
+    border-radius: 100%;
 }
 
 .psychic {
     background: #FA8581;
     box-shadow: 0 0 20px #FA8581;
+    border-radius: 100%;
 }
 
 .rock {
     background: #C9BB8A;
     box-shadow: 0 0 20px #C9BB8A;
+    border-radius: 100%;
 }
 
 .steel {
     background: #5695A3;
     box-shadow: 0 0 20px #5695A3;
+    border-radius: 100%;
 }
 
 .water {
     background: #539DDF;
     box-shadow: 0 0 20px #539DDF;
+    border-radius: 100%;
 }

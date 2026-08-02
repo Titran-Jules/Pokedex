@@ -1,8 +1,18 @@
 import { useState } from 'react'
 import Header from './components/layout/Header'
+import TypeFilterBar from './components/layout/TypeFilterBar'
+
 function App() {
   return (
-    <Header />
+    <>
+      <div>
+        <Header />
+        <TypeFilterBar/>
+      </div>
+      <div>
+        
+      </div>
+    </>
   )
 }
 

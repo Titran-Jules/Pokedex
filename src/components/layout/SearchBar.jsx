@@ -1,4 +1,3 @@
-import TypeIcon from "../ui/TypeIcon";
 import { CirclePercent } from "lucide-react";
 export function SearchBar() {
     return (
