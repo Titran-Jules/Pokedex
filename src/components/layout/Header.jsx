@@ -13,7 +13,7 @@ export default function Header() {
                     <SearchBar/>
                 </div>
                 <div>
-                    <button className="border-2 rounded-full p-1"><Sun/></button>
+                    <button className="border-2 rounded-full p-1"><Moon/></button>
                 </div>
             </header>
         </>

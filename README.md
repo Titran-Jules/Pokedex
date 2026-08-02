@@ -10,7 +10,7 @@ src/
 │   │
 │   ├── pokemon-grid/
 │   │   ├── PokemonGrid.jsx
-│   │   ├── PokemonCardt.jsx
+│   │   ├── PokemonCard.jsx
 │   │   └── PokemonCardSkeleton.jsx
 │   │
 │   ├── pokemon-detail/
@@ -33,8 +33,8 @@ src/
 │       └── EmptyState.jsx
 │
 ├── data/
-│   ├── pokemon-types.js             (couleur/icône/libellé par type — source unique)
-│   └── pokedex.js                   (151 entrées, ou fetch PokeAPI)
+│   ├── pokemon-types.ts             (couleur/icône/libellé par type — source unique)
+│   └── pokedex.ts                   (151 entrées, ou fetch PokeAPI)
 │
 ├── hooks/
 │   ├── usePokemonList.js            (filtrage + tri + recherche)
@@ -42,7 +42,7 @@ src/
 │   └── useTheme.js                  (toggle clair/sombre)
 │
 ├── types/
-│   └── pokemon.js
+│   └── pokemon.ts
 │
 └── lib/
     └── stat-helpers.js              (calcul total, formatage, etc.)
