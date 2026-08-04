@@ -11,11 +11,28 @@ import type {
 const BASE_URL = "https://pokeapi.co/api/v2";
 const GEN1 = 151;
 
-async function getJson<T>(url: string): Promise<T> {
+async function getJson<T>(url: string, attempt = 1): Promise<T> {
     const res = await fetch(url);
-    if (!res.ok) throw new Error(`Fetch failed: ${url} (${res.status})`);
+ 
+    if (!res.ok) {
+        const isTransient = res.status >= 500 || res.status === 429;
+        const maxAttempts = 4;
+ 
+        if (isTransient && attempt < maxAttempts) {
+            const delayMs = 500 * 2 ** (attempt - 1);
+            console.warn(
+                `  → ${res.status} sur ${url}, nouvelle tentative dans ${delayMs}ms (${attempt}/${maxAttempts})`
+            );
+            await new Promise((resolve) => setTimeout(resolve, delayMs));
+            return getJson<T>(url, attempt + 1);
+        }
+ 
+        throw new Error(`Fetch failed: ${url} (${res.status})`);
+    }
+ 
     return res.json() as Promise<T>;
 }
+
 
 function englishText(
     entries: { language: { name: string }; flavor_text?: string }[],
@@ -39,7 +56,7 @@ async function getWeaknesses(types: PokemonType[]): Promise<Weakness[]> {
     for(const type of types) {
         const typeData = await getJson<{
             damage_relations: { double_damage_from: { name: string }[] };
-        }>(`${BASE_URL}/types/${type}`);
+        }>(`${BASE_URL}/type/${type}`);
 
         for (const t of typeData.damage_relations.double_damage_from) {
             const key = t.name as PokemonType;
