@@ -13,11 +13,11 @@ const GEN1 = 151;
 
 async function getJson<T>(url: string, attempt = 1): Promise<T> {
     const res = await fetch(url);
- 
+
     if (!res.ok) {
         const isTransient = res.status >= 500 || res.status === 429;
         const maxAttempts = 4;
- 
+
         if (isTransient && attempt < maxAttempts) {
             const delayMs = 500 * 2 ** (attempt - 1);
             console.warn(
@@ -26,13 +26,12 @@ async function getJson<T>(url: string, attempt = 1): Promise<T> {
             await new Promise((resolve) => setTimeout(resolve, delayMs));
             return getJson<T>(url, attempt + 1);
         }
- 
+
         throw new Error(`Fetch failed: ${url} (${res.status})`);
     }
- 
+
     return res.json() as Promise<T>;
 }
-
 
 function englishText(
     entries: { language: { name: string }; flavor_text?: string }[],
@@ -53,7 +52,7 @@ function formatName(rawName: string): string {
 async function getWeaknesses(types: PokemonType[]): Promise<Weakness[]> {
     const multiplierByType = new Map<PokemonType, number>();
 
-    for(const type of types) {
+    for (const type of types) {
         const typeData = await getJson<{
             damage_relations: { double_damage_from: { name: string }[] };
         }>(`${BASE_URL}/type/${type}`);
@@ -97,7 +96,7 @@ async function getEvolutionChain(
             pokemonId: idFromUrl(node.species.url),
             levelRequired,
         });
-        for(const next of node.evolves_to as (typeof evoData.chain)[]) {
+        for (const next of node.evolves_to as (typeof evoData.chain)[]) {
             const nextLevel = next.evolution_details?.[0]?.min_level ?? null;
             walk(next, nextLevel);
         }
@@ -117,6 +116,14 @@ async function buildPokemon(id: number): Promise<Pokemon> {
             base_experience: number;
             stats: { base_stat: number; stat: { name: string } }[];
             abilities: { ability: { name: string }; is_hidden: boolean }[];
+            sprites: {
+                other: {
+                    "official-artwork": {
+                        front_default: string | null;
+                        front_shiny: string | null;
+                    };
+                };
+            };
         }>(`${BASE_URL}/pokemon/${id}`),
         getJson<{
             flavor_text_entries: { language: { name: string }; flavor_text: string; version: { name: string } }[];
@@ -168,13 +175,15 @@ async function buildPokemon(id: number): Promise<Pokemon> {
         abilities,
         weaknesses,
         evolutionChain,
+        imageUrl: pokemon.sprites.other["official-artwork"].front_default ?? "",
+        shinyImageUrl: pokemon.sprites.other["official-artwork"].front_shiny ?? "",
     };
 }
 
 async function main() {
     const results: Pokemon[] = [];
 
-    for(let id = 1; id <= GEN1; id++) {
+    for (let id = 1; id <= GEN1; id++) {
         console.log(`Fetching #${String(id).padStart(3, "0")}...`);
         const pokemon = await buildPokemon(id);
         results.push(pokemon);

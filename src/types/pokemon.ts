@@ -39,4 +39,6 @@ export interface Pokemon {
   abilities: Ability[];
   weaknesses: Weakness[];
   evolutionChain: EvolutionStep[];
+  imageUrl: string;
+  shinyImageUrl: string;
 }

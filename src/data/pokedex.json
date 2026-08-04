@@ -71,7 +71,9 @@
         "pokemonId": 3,
         "levelRequired": 32
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1.png"
   },
   {
     "id": 2,
@@ -145,7 +147,9 @@
         "pokemonId": 3,
         "levelRequired": 32
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/2.png"
   },
   {
     "id": 3,
@@ -219,7 +223,9 @@
         "pokemonId": 3,
         "levelRequired": 32
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/3.png"
   },
   {
     "id": 4,
@@ -276,7 +282,9 @@
         "pokemonId": 6,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/4.png"
   },
   {
     "id": 5,
@@ -333,7 +341,9 @@
         "pokemonId": 6,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/5.png"
   },
   {
     "id": 6,
@@ -399,7 +409,9 @@
         "pokemonId": 6,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/6.png"
   },
   {
     "id": 7,
@@ -452,7 +464,9 @@
         "pokemonId": 9,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/7.png"
   },
   {
     "id": 8,
@@ -505,7 +519,9 @@
         "pokemonId": 9,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/8.png"
   },
   {
     "id": 9,
@@ -558,7 +574,9 @@
         "pokemonId": 9,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/9.png"
   },
   {
     "id": 10,
@@ -615,7 +633,9 @@
         "pokemonId": 12,
         "levelRequired": 10
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10.png"
   },
   {
     "id": 11,
@@ -668,7 +688,9 @@
         "pokemonId": 12,
         "levelRequired": 10
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/11.png"
   },
   {
     "id": 12,
@@ -734,7 +756,9 @@
         "pokemonId": 12,
         "levelRequired": 10
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/12.png"
   },
   {
     "id": 13,
@@ -800,7 +824,9 @@
         "pokemonId": 15,
         "levelRequired": 10
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/13.png"
   },
   {
     "id": 14,
@@ -862,7 +888,9 @@
         "pokemonId": 15,
         "levelRequired": 10
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/14.png"
   },
   {
     "id": 15,
@@ -928,7 +956,9 @@
         "pokemonId": 15,
         "levelRequired": 10
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/15.png"
   },
   {
     "id": 16,
@@ -994,7 +1024,9 @@
         "pokemonId": 18,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/16.png"
   },
   {
     "id": 17,
@@ -1060,7 +1092,9 @@
         "pokemonId": 18,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/17.png"
   },
   {
     "id": 18,
@@ -1126,7 +1160,9 @@
         "pokemonId": 18,
         "levelRequired": 36
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/18.png"
   },
   {
     "id": 19,
@@ -1175,7 +1211,9 @@
         "pokemonId": 20,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/19.png"
   },
   {
     "id": 20,
@@ -1224,7 +1262,9 @@
         "pokemonId": 20,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/20.png"
   },
   {
     "id": 21,
@@ -1282,7 +1322,9 @@
         "pokemonId": 22,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/21.png"
   },
   {
     "id": 22,
@@ -1340,7 +1382,9 @@
         "pokemonId": 22,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/22.png"
   },
   {
     "id": 23,
@@ -1393,7 +1437,9 @@
         "pokemonId": 24,
         "levelRequired": 22
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/23.png"
   },
   {
     "id": 24,
@@ -1446,7 +1492,9 @@
         "pokemonId": 24,
         "levelRequired": 22
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/24.png"
   },
   {
     "id": 25,
@@ -1495,7 +1543,9 @@
         "pokemonId": 26,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/25.png"
   },
   {
     "id": 26,
@@ -1544,7 +1594,9 @@
         "pokemonId": 26,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/26.png"
   },
   {
     "id": 27,
@@ -1597,7 +1649,9 @@
         "pokemonId": 28,
         "levelRequired": 22
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/27.png"
   },
   {
     "id": 28,
@@ -1650,7 +1704,9 @@
         "pokemonId": 28,
         "levelRequired": 22
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/28.png"
   },
   {
     "id": 29,
@@ -1707,7 +1763,9 @@
         "pokemonId": 31,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/29.png"
   },
   {
     "id": 30,
@@ -1764,7 +1822,9 @@
         "pokemonId": 31,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/30.png"
   },
   {
     "id": 31,
@@ -1834,7 +1894,9 @@
         "pokemonId": 31,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/31.png"
   },
   {
     "id": 32,
@@ -1891,7 +1953,9 @@
         "pokemonId": 34,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/32.png"
   },
   {
     "id": 33,
@@ -1948,7 +2012,9 @@
         "pokemonId": 34,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/33.png"
   },
   {
     "id": 34,
@@ -2018,7 +2084,9 @@
         "pokemonId": 34,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/34.png"
   },
   {
     "id": 35,
@@ -2075,7 +2143,9 @@
         "pokemonId": 36,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/35.png"
   },
   {
     "id": 36,
@@ -2132,7 +2202,9 @@
         "pokemonId": 36,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/36.png"
   },
   {
     "id": 37,
@@ -2185,7 +2257,9 @@
         "pokemonId": 38,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/37.png"
   },
   {
     "id": 38,
@@ -2238,7 +2312,9 @@
         "pokemonId": 38,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/38.png"
   },
   {
     "id": 39,
@@ -2300,7 +2376,9 @@
         "pokemonId": 40,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/39.png"
   },
   {
     "id": 40,
@@ -2362,7 +2440,9 @@
         "pokemonId": 40,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/40.png"
   },
   {
     "id": 41,
@@ -2428,7 +2508,9 @@
         "pokemonId": 169,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/41.png"
   },
   {
     "id": 42,
@@ -2494,7 +2576,9 @@
         "pokemonId": 169,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/42.png"
   },
   {
     "id": 43,
@@ -2572,7 +2656,9 @@
         "pokemonId": 182,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/43.png"
   },
   {
     "id": 44,
@@ -2650,7 +2736,9 @@
         "pokemonId": 182,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/44.png"
   },
   {
     "id": 45,
@@ -2728,7 +2816,9 @@
         "pokemonId": 182,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/45.png"
   },
   {
     "id": 46,
@@ -2798,7 +2888,9 @@
         "pokemonId": 47,
         "levelRequired": 24
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/46.png"
   },
   {
     "id": 47,
@@ -2868,7 +2960,9 @@
         "pokemonId": 47,
         "levelRequired": 24
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/47.png"
   },
   {
     "id": 48,
@@ -2934,7 +3028,9 @@
         "pokemonId": 49,
         "levelRequired": 31
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/48.png"
   },
   {
     "id": 49,
@@ -3000,7 +3096,9 @@
         "pokemonId": 49,
         "levelRequired": 31
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/49.png"
   },
   {
     "id": 50,
@@ -3057,7 +3155,9 @@
         "pokemonId": 51,
         "levelRequired": 26
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/50.png"
   },
   {
     "id": 51,
@@ -3114,7 +3214,9 @@
         "pokemonId": 51,
         "levelRequired": 26
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/51.png"
   },
   {
     "id": 52,
@@ -3167,7 +3269,9 @@
         "pokemonId": 863,
         "levelRequired": 28
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/52.png"
   },
   {
     "id": 53,
@@ -3220,7 +3324,9 @@
         "pokemonId": 863,
         "levelRequired": 28
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/53.png"
   },
   {
     "id": 54,
@@ -3273,7 +3379,9 @@
         "pokemonId": 55,
         "levelRequired": 33
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/54.png"
   },
   {
     "id": 55,
@@ -3326,7 +3434,9 @@
         "pokemonId": 55,
         "levelRequired": 33
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/55.png"
   },
   {
     "id": 56,
@@ -3387,7 +3497,9 @@
         "pokemonId": 979,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/56.png"
   },
   {
     "id": 57,
@@ -3448,7 +3560,9 @@
         "pokemonId": 979,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/57.png"
   },
   {
     "id": 58,
@@ -3505,7 +3619,9 @@
         "pokemonId": 59,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/58.png"
   },
   {
     "id": 59,
@@ -3562,7 +3678,9 @@
         "pokemonId": 59,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/59.png"
   },
   {
     "id": 60,
@@ -3623,7 +3741,9 @@
         "pokemonId": 186,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/60.png"
   },
   {
     "id": 61,
@@ -3684,7 +3804,9 @@
         "pokemonId": 186,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/61.png"
   },
   {
     "id": 62,
@@ -3758,7 +3880,9 @@
         "pokemonId": 186,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/62.png"
   },
   {
     "id": 63,
@@ -3819,7 +3943,9 @@
         "pokemonId": 65,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/63.png"
   },
   {
     "id": 64,
@@ -3880,7 +4006,9 @@
         "pokemonId": 65,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/64.png"
   },
   {
     "id": 65,
@@ -3941,7 +4069,9 @@
         "pokemonId": 65,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/65.png"
   },
   {
     "id": 66,
@@ -4002,7 +4132,9 @@
         "pokemonId": 68,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/66.png"
   },
   {
     "id": 67,
@@ -4063,7 +4195,9 @@
         "pokemonId": 68,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/67.png"
   },
   {
     "id": 68,
@@ -4124,7 +4258,9 @@
         "pokemonId": 68,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/68.png"
   },
   {
     "id": 69,
@@ -4198,7 +4334,9 @@
         "pokemonId": 71,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/69.png"
   },
   {
     "id": 70,
@@ -4272,7 +4410,9 @@
         "pokemonId": 71,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/70.png"
   },
   {
     "id": 71,
@@ -4346,7 +4486,9 @@
         "pokemonId": 71,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/71.png"
   },
   {
     "id": 72,
@@ -4408,7 +4550,9 @@
         "pokemonId": 73,
         "levelRequired": 30
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/72.png"
   },
   {
     "id": 73,
@@ -4470,7 +4614,9 @@
         "pokemonId": 73,
         "levelRequired": 30
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/73.png"
   },
   {
     "id": 74,
@@ -4544,7 +4690,9 @@
         "pokemonId": 76,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/74.png"
   },
   {
     "id": 75,
@@ -4618,7 +4766,9 @@
         "pokemonId": 76,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/75.png"
   },
   {
     "id": 76,
@@ -4692,7 +4842,9 @@
         "pokemonId": 76,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/76.png"
   },
   {
     "id": 77,
@@ -4749,7 +4901,9 @@
         "pokemonId": 78,
         "levelRequired": 40
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/77.png"
   },
   {
     "id": 78,
@@ -4806,7 +4960,9 @@
         "pokemonId": 78,
         "levelRequired": 40
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/78.png"
   },
   {
     "id": 79,
@@ -4876,7 +5032,9 @@
         "pokemonId": 199,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/79.png"
   },
   {
     "id": 80,
@@ -4946,7 +5104,9 @@
         "pokemonId": 199,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/80.png"
   },
   {
     "id": 81,
@@ -5008,7 +5168,9 @@
         "pokemonId": 462,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/81.png"
   },
   {
     "id": 82,
@@ -5070,7 +5232,9 @@
         "pokemonId": 462,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/82.png"
   },
   {
     "id": 83,
@@ -5132,7 +5296,9 @@
         "pokemonId": 865,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/83.png"
   },
   {
     "id": 84,
@@ -5194,7 +5360,9 @@
         "pokemonId": 85,
         "levelRequired": 31
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/84.png"
   },
   {
     "id": 85,
@@ -5256,7 +5424,9 @@
         "pokemonId": 85,
         "levelRequired": 31
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/85.png"
   },
   {
     "id": 86,
@@ -5309,7 +5479,9 @@
         "pokemonId": 87,
         "levelRequired": 34
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/86.png"
   },
   {
     "id": 87,
@@ -5379,7 +5551,9 @@
         "pokemonId": 87,
         "levelRequired": 34
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/87.png"
   },
   {
     "id": 88,
@@ -5432,7 +5606,9 @@
         "pokemonId": 89,
         "levelRequired": 38
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/88.png"
   },
   {
     "id": 89,
@@ -5485,7 +5661,9 @@
         "pokemonId": 89,
         "levelRequired": 38
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/89.png"
   },
   {
     "id": 90,
@@ -5538,7 +5716,9 @@
         "pokemonId": 91,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/90.png"
   },
   {
     "id": 91,
@@ -5608,7 +5788,9 @@
         "pokemonId": 91,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/91.png"
   },
   {
     "id": 92,
@@ -5666,7 +5848,9 @@
         "pokemonId": 94,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/92.png"
   },
   {
     "id": 93,
@@ -5724,7 +5908,9 @@
         "pokemonId": 94,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/93.png"
   },
   {
     "id": 94,
@@ -5782,7 +5968,9 @@
         "pokemonId": 94,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/94.png"
   },
   {
     "id": 95,
@@ -5852,7 +6040,9 @@
         "pokemonId": 208,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/95.png"
   },
   {
     "id": 96,
@@ -5909,7 +6099,9 @@
         "pokemonId": 97,
         "levelRequired": 26
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/96.png"
   },
   {
     "id": 97,
@@ -5966,7 +6158,9 @@
         "pokemonId": 97,
         "levelRequired": 26
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/97.png"
   },
   {
     "id": 98,
@@ -6019,7 +6213,9 @@
         "pokemonId": 99,
         "levelRequired": 28
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/98.png"
   },
   {
     "id": 99,
@@ -6072,7 +6268,9 @@
         "pokemonId": 99,
         "levelRequired": 28
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/99.png"
   },
   {
     "id": 100,
@@ -6121,7 +6319,9 @@
         "pokemonId": 101,
         "levelRequired": 30
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/100.png"
   },
   {
     "id": 101,
@@ -6170,7 +6370,9 @@
         "pokemonId": 101,
         "levelRequired": 30
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/101.png"
   },
   {
     "id": 102,
@@ -6240,7 +6442,9 @@
         "pokemonId": 103,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/102.png"
   },
   {
     "id": 103,
@@ -6310,7 +6514,9 @@
         "pokemonId": 103,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/103.png"
   },
   {
     "id": 104,
@@ -6367,7 +6573,9 @@
         "pokemonId": 105,
         "levelRequired": 28
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/104.png"
   },
   {
     "id": 105,
@@ -6424,7 +6632,9 @@
         "pokemonId": 105,
         "levelRequired": 28
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/105.png"
   },
   {
     "id": 106,
@@ -6489,7 +6699,9 @@
         "pokemonId": 237,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/106.png"
   },
   {
     "id": 107,
@@ -6554,7 +6766,9 @@
         "pokemonId": 237,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/107.png"
   },
   {
     "id": 108,
@@ -6603,7 +6817,9 @@
         "pokemonId": 463,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/108.png"
   },
   {
     "id": 109,
@@ -6656,7 +6872,9 @@
         "pokemonId": 110,
         "levelRequired": 35
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/109.png"
   },
   {
     "id": 110,
@@ -6709,7 +6927,9 @@
         "pokemonId": 110,
         "levelRequired": 35
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/110.png"
   },
   {
     "id": 111,
@@ -6783,7 +7003,9 @@
         "pokemonId": 464,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/111.png"
   },
   {
     "id": 112,
@@ -6857,7 +7079,9 @@
         "pokemonId": 464,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/112.png"
   },
   {
     "id": 113,
@@ -6910,7 +7134,9 @@
         "pokemonId": 242,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/113.png"
   },
   {
     "id": 114,
@@ -6975,7 +7201,9 @@
         "pokemonId": 465,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/114.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/114.png"
   },
   {
     "id": 115,
@@ -7020,7 +7248,9 @@
         "pokemonId": 115,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/115.png"
   },
   {
     "id": 116,
@@ -7077,7 +7307,9 @@
         "pokemonId": 230,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/116.png"
   },
   {
     "id": 117,
@@ -7134,7 +7366,9 @@
         "pokemonId": 230,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/117.png"
   },
   {
     "id": 118,
@@ -7187,7 +7421,9 @@
         "pokemonId": 119,
         "levelRequired": 33
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/118.png"
   },
   {
     "id": 119,
@@ -7240,7 +7476,9 @@
         "pokemonId": 119,
         "levelRequired": 33
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/119.png"
   },
   {
     "id": 120,
@@ -7293,7 +7531,9 @@
         "pokemonId": 121,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/120.png"
   },
   {
     "id": 121,
@@ -7359,7 +7599,9 @@
         "pokemonId": 121,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/121.png"
   },
   {
     "id": 122,
@@ -7429,7 +7671,9 @@
         "pokemonId": 866,
         "levelRequired": 42
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/122.png"
   },
   {
     "id": 123,
@@ -7499,7 +7743,9 @@
         "pokemonId": 900,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/123.png"
   },
   {
     "id": 124,
@@ -7573,7 +7819,9 @@
         "pokemonId": 124,
         "levelRequired": 30
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/124.png"
   },
   {
     "id": 125,
@@ -7622,7 +7870,9 @@
         "pokemonId": 466,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/125.png"
   },
   {
     "id": 126,
@@ -7679,7 +7929,9 @@
         "pokemonId": 467,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/126.png"
   },
   {
     "id": 127,
@@ -7732,7 +7984,9 @@
         "pokemonId": 127,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/127.png"
   },
   {
     "id": 128,
@@ -7777,7 +8031,9 @@
         "pokemonId": 128,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/128.png"
   },
   {
     "id": 129,
@@ -7826,7 +8082,9 @@
         "pokemonId": 130,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/129.png"
   },
   {
     "id": 130,
@@ -7884,7 +8142,9 @@
         "pokemonId": 130,
         "levelRequired": 20
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/130.png"
   },
   {
     "id": 131,
@@ -7950,7 +8210,9 @@
         "pokemonId": 131,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/131.png"
   },
   {
     "id": 132,
@@ -7991,7 +8253,9 @@
         "pokemonId": 132,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/132.png"
   },
   {
     "id": 133,
@@ -8068,7 +8332,9 @@
         "pokemonId": 700,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/133.png"
   },
   {
     "id": 134,
@@ -8145,7 +8411,9 @@
         "pokemonId": 700,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/134.png"
   },
   {
     "id": 135,
@@ -8218,7 +8486,9 @@
         "pokemonId": 700,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/135.png"
   },
   {
     "id": 136,
@@ -8299,7 +8569,9 @@
         "pokemonId": 700,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/136.png"
   },
   {
     "id": 137,
@@ -8352,7 +8624,9 @@
         "pokemonId": 474,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/137.png"
   },
   {
     "id": 138,
@@ -8422,7 +8696,9 @@
         "pokemonId": 139,
         "levelRequired": 40
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/138.png"
   },
   {
     "id": 139,
@@ -8492,7 +8768,9 @@
         "pokemonId": 139,
         "levelRequired": 40
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/139.png"
   },
   {
     "id": 140,
@@ -8562,7 +8840,9 @@
         "pokemonId": 141,
         "levelRequired": 40
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/140.png"
   },
   {
     "id": 141,
@@ -8632,7 +8912,9 @@
         "pokemonId": 141,
         "levelRequired": 40
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/141.png"
   },
   {
     "id": 142,
@@ -8706,7 +8988,9 @@
         "pokemonId": 142,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/142.png"
   },
   {
     "id": 143,
@@ -8755,7 +9039,9 @@
         "pokemonId": 143,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/143.png"
   },
   {
     "id": 144,
@@ -8817,7 +9103,9 @@
         "pokemonId": 144,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/144.png"
   },
   {
     "id": 145,
@@ -8871,7 +9159,9 @@
         "pokemonId": 145,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/145.png"
   },
   {
     "id": 146,
@@ -8929,7 +9219,9 @@
         "pokemonId": 146,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/146.png"
   },
   {
     "id": 147,
@@ -8986,7 +9278,9 @@
         "pokemonId": 149,
         "levelRequired": 55
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/147.png"
   },
   {
     "id": 148,
@@ -9043,7 +9337,9 @@
         "pokemonId": 149,
         "levelRequired": 55
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/148.png"
   },
   {
     "id": 149,
@@ -9109,7 +9405,9 @@
         "pokemonId": 149,
         "levelRequired": 55
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/149.png"
   },
   {
     "id": 150,
@@ -9158,7 +9456,9 @@
         "pokemonId": 150,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/150.png"
   },
   {
     "id": 151,
@@ -9203,6 +9503,8 @@
         "pokemonId": 151,
         "levelRequired": null
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
+    "shinyImageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/151.png"
   }
 ]
