@@ -3,25 +3,25 @@ import { typeMeta } from '../../data/pokemon-type-meta';
 import TypeIcon from '../ui/TypeIcon';
 
 const INACTIVE_CLASS =
-  'bg-surface border-border text-text-secondary hover:bg-surface-hover';
-  
-export default function TypeFilterBar({ selectedTypes, onToggleType, onReset }) {
+  'bg-surface border-border text-text-secondary hover:bg-surface-hover hover:text-text-primary';
+
+export default function TypeFilterBar({ selectedTypes = [], onToggleType, onReset }) {
   const isAllActive = selectedTypes.length === 0;
 
   return (
-    <div className="flex gap-3 items-center flex-wrap">
-      <span className="text-xs font-medium text-text-muted tracking-wide">
+    <div className="flex items-center gap-3 py-3 px-4 md:px-8 overflow-x-auto no-scrollbar border-b border-border/50 bg-bg/50 backdrop-blur-sm">
+      <span className="text-[10px] font-pixel text-text-muted uppercase tracking-wider shrink-0">
         TYPE
       </span>
 
-      <div className="flex gap-2 flex-wrap">
+      <div className="flex items-center gap-2 flex-wrap">
         <button
           type="button"
           onClick={onReset}
           aria-pressed={isAllActive}
-          className={`px-3 py-1.5 rounded-xl border text-sm transition-colors ${
+          className={`px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-all duration-200 ${
             isAllActive
-              ? 'bg-brand/15 border-brand text-brand'
+              ? 'bg-brand/15 border-brand text-brand shadow-sm shadow-brand/10'
               : INACTIVE_CLASS
           }`}
         >
@@ -29,7 +29,7 @@ export default function TypeFilterBar({ selectedTypes, onToggleType, onReset }) 
         </button>
 
         {pokemonTypes.map((type) => {
-          const meta = typeMeta[type];
+          const meta = typeMeta[type] || { label: type };
           const isActive = selectedTypes.includes(type);
 
           return (
@@ -38,12 +38,14 @@ export default function TypeFilterBar({ selectedTypes, onToggleType, onReset }) 
               type="button"
               onClick={() => onToggleType(type)}
               aria-pressed={isActive}
-              className={`flex gap-2 items-center px-3 py-1.5 rounded-xl border text-sm transition-colors ${
-                isActive ? meta.activeClass : INACTIVE_CLASS
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-medium transition-all duration-200 capitalize ${
+                isActive
+                  ? `bg-type-${type}/20 border-type-${type} text-type-${type} shadow-sm`
+                  : INACTIVE_CLASS
               }`}
             >
-              <TypeIcon type={type} className="w-4 h-4" />
-              <span>{meta.label}</span>
+              <TypeIcon type={type} className="w-3.5 h-3.5" />
+              <span>{meta.label || type}</span>
             </button>
           );
         })}

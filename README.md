@@ -5,8 +5,7 @@ src/
 │   ├── layout/
 │   │   ├── Header.jsx
 │   │   ├── SearchBar.jsx
-│   │   ├── TypeFilterBar.jsx
-│   │   └── ProgressCounter.jsx
+│   │   └── TypeFilterBar.jsx
 │   │
 │   ├── pokemon-grid/
 │   │   ├── PokemonGrid.jsx
