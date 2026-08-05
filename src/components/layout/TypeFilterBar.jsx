@@ -1,23 +1,55 @@
-import { pokemonTypes } from '../../data/pokemon-type.js';
-import TypeIcon from '../ui/TypeIcon.jsx';
+import { pokemonTypes } from '../../data/pokemon-type';
+import { typeMeta } from '../../data/pokemon-type-meta';
+import TypeIcon from '../ui/TypeIcon';
 
-export default function TypeFilterBar() {
-    return (
-        <>
-            <div className='flex gap-3 items-center'>
-                <div>
-                    <h1 className='text-text-muted'>TYPE</h1>
-                </div>
-                <div className='flex gap-4'>
-                    {pokemonTypes.map((type) => (
-                        <div key={type} className='flex gap-2 items-center border-[0.5px] border-gray-400 rounded-xl p-1 bg-gray-200'>
-                            <TypeIcon type={type} style={"w-4 h-4 p-1"}/>
-                            <span className='text-text-secondary'>{type}</span>
-                        </div>
-                    ))}
-                </div>
+const INACTIVE_CLASS =
+  'bg-surface border-border text-text-secondary hover:bg-surface-hover hover:text-text-primary';
 
-            </div>
-        </>
-    )
+export default function TypeFilterBar({ selectedTypes = [], onToggleType, onReset }) {
+  const isAllActive = selectedTypes.length === 0;
+
+  return (
+    <div className="flex items-center gap-3 py-3 px-4 md:px-8 overflow-x-auto no-scrollbar border-b border-border/50 bg-bg/50 backdrop-blur-sm">
+      <span className="text-[10px] font-pixel text-text-muted uppercase tracking-wider shrink-0">
+        TYPE
+      </span>
+
+      <div className="flex items-center gap-2 flex-wrap">
+        <button
+          type="button"
+          onClick={onReset}
+          aria-pressed={isAllActive}
+          className={`px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-all duration-200 ${
+            isAllActive
+              ? 'bg-brand/15 border-brand text-brand shadow-sm shadow-brand/10'
+              : INACTIVE_CLASS
+          }`}
+        >
+          All
+        </button>
+
+        {pokemonTypes.map((type) => {
+          const meta = typeMeta[type] || { label: type };
+          const isActive = selectedTypes.includes(type);
+
+          return (
+            <button
+              key={type}
+              type="button"
+              onClick={() => onToggleType(type)}
+              aria-pressed={isActive}
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-medium transition-all duration-200 capitalize ${
+                isActive
+                  ? `bg-type-${type}/20 border-type-${type} text-type-${type} shadow-sm`
+                  : INACTIVE_CLASS
+              }`}
+            >
+              <TypeIcon type={type} className="w-3.5 h-3.5" />
+              <span>{meta.label || type}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
 }

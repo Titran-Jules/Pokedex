@@ -7,7 +7,6 @@ function App() {
     <>
       <div>
         <Header />
-        <TypeFilterBar/>
       </div>
       <div>
         

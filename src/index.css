@@ -40,15 +40,19 @@
     --color-type-electric: #f8d030;
     --color-type-grass: #78c850;
     --color-type-ice: #98d8d8;
-    --color-type-fight: #c03028;
+    --color-type-fighting: #c03028;
     --color-type-poison: #a040a0;
     --color-type-ground: #e0c068;
-    --color-type-fly: #a890f0;
+    --color-type-flying: #a890f0;
     --color-type-psychic: #f85888;
     --color-type-bug: #a8b820;
     --color-type-rock: #b8a038;
     --color-type-ghost: #705898;
     --color-type-dragon: #7038f8;
+    --color-type-dark: #705848;
+    --color-type-steel: #b8b8d0;
+    --color-type-fairy: #ee99ac;
+
 }
     
 /*--- light mode ---*/
