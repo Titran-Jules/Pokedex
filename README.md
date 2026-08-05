@@ -33,7 +33,8 @@ src/
 │
 ├── data/
 │   ├── pokemon-types.ts             (couleur/icône/libellé par type — source unique)
-│   └── pokedex.ts                   (151 entrées, ou fetch PokeAPI)
+│   ├── pokedex.ts                   (151 entrées, ou fetch PokeAPI)
+|   └── pokemon-type-meta.ts
 │
 ├── hooks/
 │   ├── usePokemonList.js            (filtrage + tri + recherche)
