@@ -44,7 +44,7 @@ export default function TypeFilterBar({ selectedTypes = [], onToggleType, onRese
                   : INACTIVE_CLASS
               }`}
             >
-              <TypeIcon type={type} className="w-3.5 h-3.5" />
+              <TypeIcon type={type} style="w-4 h-4" />
               <span>{meta.label || type}</span>
             </button>
           );
