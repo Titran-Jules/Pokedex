@@ -42,14 +42,12 @@ export default function PokedexIntro({ onComplete }) {
       >
         <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-cyan-500/20 blur-xl rounded-full transition-all duration-500 group-hover:bg-cyan-400/40 group-hover:w-full" />
 
-        {/* SVG du Logo Pokédex */}
         <svg
           className="w-72 h-72 md:w-96 md:h-96 drop-shadow-2xl"
           viewBox="0 0 280 280"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          {/* Coque Rouge */}
           <rect
             x="10"
             y="10"

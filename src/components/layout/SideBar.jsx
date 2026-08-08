@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Disc, Briefcase, Map, Menu, X } from "lucide-react";
 
+import Pokeball from "../ui/Pokedex";
+
 export default function Sidebar() {
   const [activeTab, setActiveTab] = useState("pokemon");
   const [isOpenMobile, setIsOpenMobile] = useState(false);
@@ -9,7 +11,7 @@ export default function Sidebar() {
     {
       id: "pokemon",
       label: "Liste Pokémon",
-      icon: Disc,
+      icon: Pokeball,
     },
     {
       id: "items",
@@ -40,29 +42,15 @@ export default function Sidebar() {
       )}
 
       <aside
-        className={`fixed lg:sticky top-0 left-0 z-30 h-screen w-64 bg-bg-elevated border-r border-border flex flex-col justify-between p-4 transition-transform duration-300 ease-in-out ${
+        className={`fixed lg:sticky top-0 left-0 z-30 h-screen w-20 bg-bg-elevated border-r border-border flex flex-col justify-between p-4 transition-transform duration-300 ease-in-out ${
           isOpenMobile ? "translate-x-0" : "-translate-x-full lg:translate-x-0"
         }`}
       >
         <div className="space-y-6">
-          <div className="flex items-center gap-3 px-2 pt-2">
-            <div className="w-8 h-8 rounded-full bg-brand/20 border border-brand flex items-center justify-center">
-              <span className="w-3 h-3 rounded-full bg-brand animate-pulse" />
-            </div>
-            <div>
-              <h1 className="font-display font-bold text-sm text-text-primary tracking-wide">
-                POKEDEX
-              </h1>
-              <span className="font-pixel text-[8px] text-text-muted">v2.0.0</span>
-            </div>
-          </div>
 
           <div className="h-px bg-border w-full" />
 
           <nav className="space-y-1.5">
-            <span className="px-3 font-pixel text-[8px] text-text-muted uppercase tracking-wider block mb-2">
-              Navigation
-            </span>
 
             {navItems.map((item) => {
               const Icon = item.icon;
@@ -83,18 +71,10 @@ export default function Sidebar() {
                       isActive ? "scale-110 text-brand" : "text-text-muted"
                     }`}
                   />
-                  <span>{item.label}</span>
                 </button>
               );
             })}
           </nav>
-        </div>
-
-        <div className="p-3 bg-surface rounded-md border border-border flex items-center gap-3">
-          <div className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-          <span className="font-pixel text-[8px] text-text-muted">
-            SYSTÈME EN LIGNE
-          </span>
         </div>
       </aside>
     </>
