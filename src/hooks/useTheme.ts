@@ -1,36 +1,27 @@
-import { useState, useEffect, useCallback } from "react";
-
-export type Theme = "light" | "dark";
+import { useState, useEffect } from "react";
 
 export function useTheme() {
-  const [theme, setThemeState] = useState<Theme>(() => {
-    const savedTheme = localStorage.getItem("pokedex-theme") as Theme | null;
-    if (savedTheme) return savedTheme;
-
-    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      return "dark";
+  const [isDark, setIsDark] = useState(() => {
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+      return savedTheme === "dark";
     }
-
-    return "light";
+    return false;
   });
 
   useEffect(() => {
     const root = document.documentElement;
-    if (theme === "dark") {
+
+    if (isDark) {
       root.classList.add("dark");
+      localStorage.setItem("theme", "dark");
     } else {
       root.classList.remove("dark");
+      localStorage.setItem("theme", "light");
     }
-    localStorage.setItem("pokedex-theme", theme);
-  }, [theme]);
+  }, [isDark]);
 
-  const toggleTheme = useCallback(() => {
-    setThemeState((prev) => (prev === "dark" ? "light" : "dark"));
-  }, []);
+  const toggleTheme = () => setIsDark((prev) => !prev);
 
-  return {
-    theme,
-    isDark: theme === "dark",
-    toggleTheme,
-  };
+  return { isDark, toggleTheme };
 }

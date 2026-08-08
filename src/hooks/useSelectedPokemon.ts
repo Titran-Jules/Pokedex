@@ -1,10 +1,18 @@
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect } from "react";
 import type { Pokemon } from "../types/pokemon";
 
 export function useSelectedPokemon(pokemonList: Pokemon[], initialId?: number) {
   const [selectedId, setSelectedId] = useState<number | null>(
     initialId ?? pokemonList[0]?.id ?? null
   );
+  
+  useEffect(() => {
+    if (pokemonList.length > 0 && !pokemonList.some((p) => p.id === selectedId)) {
+      if (!selectedId) {
+        setSelectedId(pokemonList[0].id);
+      }
+    }
+  }, [pokemonList, selectedId]);
 
   const currentIndex = useMemo(() => {
     if (selectedId === null) return -1;
@@ -39,7 +47,7 @@ export function useSelectedPokemon(pokemonList: Pokemon[], initialId?: number) {
 
   return {
     selectedPokemon,
-    selectedId: selectedPokemon?.id ?? null,
+    selectedId,
     selectPokemon,
     goToPrev,
     goToNext,

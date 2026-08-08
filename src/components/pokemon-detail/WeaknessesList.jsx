@@ -4,8 +4,8 @@ export default function WeaknessesList({ weaknesses = [] }) {
   if (!weaknesses.length) return null;
 
   return (
-    <div className="w-full mt-6">
-      <span className="font-pixel text-[9px] text-text-muted tracking-wider uppercase block mb-2.5">
+    <div className="w-full mt-5 bg-surface p-4 rounded-md border border-border">
+      <span className="font-pixel text-[9px] text-text-muted tracking-wider uppercase block mb-3">
         WEAKNESSES
       </span>
 

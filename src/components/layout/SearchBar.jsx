@@ -1,14 +1,15 @@
 import { Search, X } from "lucide-react";
+import Pokeball from "../ui/Pokedex";
 
 export function SearchBar({ value = "", onChange }) {
     return (
         <div className="relative flex items-center w-full">
-            <Search className="absolute left-3.5 w-4 h-4 text-text-muted pointer-events-none" />
+            <Pokeball size={20} className="absolute left-3.5 group-hover:rotate-45 transition-transform duration-300" />
             <input
                 type="text"
                 value={value}
                 onChange={(e) => onChange?.(e.target.value)}
-                placeholder="Rechercher un Pokémon..."
+                placeholder="search a pokemon..."
                 className="w-full pl-10 pr-9 py-2 bg-surface hover:bg-surface-hover focus:bg-surface border border-border focus:border-brand/50 rounded-full text-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-brand/20 transition-all duration-200"
             />
             {value && (

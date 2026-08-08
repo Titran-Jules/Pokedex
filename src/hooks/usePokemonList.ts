@@ -31,7 +31,7 @@ export function usePokemonList({ initialList, initialSort = "id-asc" }: UsePokem
 
                 const matchesType = 
                     selectedTypes.length === 0 ||
-                    selectedTypes.every((t) => pokemon.types.includes(t));
+                    selectedTypes.some((t) => pokemon.types.includes(t));
 
                 return matchesSearch && matchesType;
             })

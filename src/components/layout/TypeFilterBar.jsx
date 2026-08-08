@@ -9,7 +9,7 @@ export default function TypeFilterBar({ selectedTypes = [], onToggleType, onRese
   const isAllActive = selectedTypes.length === 0;
 
   return (
-    <div className="flex items-center gap-3 py-3 px-4 md:px-8 overflow-x-auto no-scrollbar border-b border-border/50 bg-bg/50 backdrop-blur-sm">
+    <div className="flex items-center gap-3 py-3 px-4 md:px-8 overflow-x-auto no-scrollbar border-b border-border/50 bg-bg/50 backdrop-blur-sm sticky top-15 z-40">
       <span className="text-[10px] font-pixel text-text-muted uppercase tracking-wider shrink-0">
         TYPE
       </span>
@@ -44,7 +44,7 @@ export default function TypeFilterBar({ selectedTypes = [], onToggleType, onRese
                   : INACTIVE_CLASS
               }`}
             >
-              <TypeIcon type={type} style="w-4 h-4" />
+              <TypeIcon type={type} style="w-4 h-4 p-0.5" />
               <span>{meta.label || type}</span>
             </button>
           );
