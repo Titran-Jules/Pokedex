@@ -11,7 +11,7 @@ export default function QuickStats({ height, weight, baseExp, statTotal }) {
       {stats.map((item) => (
         <div
           key={item.label}
-          className="bg-surface border border-border rounded-(--radius-sm) p-3 flex flex-col justify-between"
+          className="bg-surface-hover border border-border rounded-(--radius-sm) p-3 flex flex-col justify-between"
         >
           <span className="font-sans font-semibold text-[9px] text-text-muted tracking-wider uppercase">
             {item.label}

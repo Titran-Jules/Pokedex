@@ -19,10 +19,8 @@ export default function Header({ searchValue, onSearchChange }) {
     return (
         <header className="sticky top-0 z-50 bg-bg-elevated/80 backdrop-blur-md border-b border-border px-4 md:px-8 py-3 transition-colors duration-300">
             <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3">
-                    <div className="flex items-center justify-center w-10 h-10 rounded-full bg-brand/10 border border-brand/20">
-                        <img src="./logo_pokedex.png" alt="Pokédex Logo" className="w-6 h-6 object-contain" />
-                    </div>
+                <div className="flex items-center gap-3 fixed left-8">
+                    <img src="./logo_pokedex.png" alt="Pokédex Logo" className="w-8 h-8 object-contain" />
                     <div className="flex flex-col">
                         <div className="flex items-center gap-2">
                             <h1 className="font-display font-bold text-xl md:text-2xl text-text-primary tracking-tight">
@@ -36,7 +34,7 @@ export default function Header({ searchValue, onSearchChange }) {
                     <SearchBar value={searchValue} onChange={onSearchChange} />
                 </div>
 
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-4 fixed right-15">
                     <button
                         type="button"
                         onClick={toggleTheme}

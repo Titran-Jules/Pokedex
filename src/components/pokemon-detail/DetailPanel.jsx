@@ -29,7 +29,7 @@ export default function DetailPanel({
     (stats.speed || 0);
 
   const formattedAbilities = pokemon.abilities?.map((a) => 
-    typeof a === "string" ? a : `${a.name}${a.isHidden ? " (Hidden)" : ""}`
+    typeof a === "string" ? a : `${a.name}${a.isHidden ? " (Caché)" : ""}`
   ) || [];
 
   const formattedWeaknesses = pokemon.weaknesses?.map((w) => 
@@ -37,7 +37,14 @@ export default function DetailPanel({
   ) || [];
 
   return (
-    <div className="flex flex-col items-center w-full pb-8">
+    <div className="flex flex-col items-center w-full pb-10">
+      <DetailNavigation 
+        onPrev={onPrev} 
+        onNext={onNext} 
+        hasPrev={hasPrev} 
+        hasNext={hasNext} 
+      />
+
       <DetailHeader
         id={pokemon.id}
         name={pokemon.name}
@@ -45,7 +52,9 @@ export default function DetailPanel({
         types={pokemon.types}
       />
 
-      <DexEntry description={pokemon.dexEntry} />
+      <div className="w-full mb-4">
+        <DexEntry description={pokemon.dexEntry} />
+      </div>
 
       <QuickStats
         height={pokemon.heightM}
@@ -54,19 +63,22 @@ export default function DetailPanel({
         statTotal={statTotal}
       />
 
-      <div className="w-full mt-2">
-        <span className="font-pixel text-[9px] text-text-muted tracking-wider uppercase block mb-1">
-          CAPACITIES
-        </span>
+      <div className="w-full mt-4 bg-surface p-5 rounded-md border border-border shadow-sm">
+        <div className="flex items-center justify-between mb-4 border-b border-border pb-2">
+          <span className="font-pixel text-[9px] text-text-muted tracking-wider uppercase">
+            STATS
+          </span>
+          <div className="flex items-center gap-1.5">
+            <span className="font-pixel text-[8px] text-text-muted uppercase">TOTAL:</span>
+            <span className="font-display font-bold text-base text-amber-400">{statTotal}</span>
+          </div>
+        </div>
 
         <StatsRadar stats={stats} />
 
-        <div className="flex flex-col items-center my-2">
-          <span className="font-pixel text-[9px] text-text-muted uppercase">TOTAL</span>
-          <span className="font-display font-bold text-xl text-amber-400">{statTotal}</span>
+        <div className="mt-4 pt-2">
+          <StatsBarList stats={stats} />
         </div>
-
-        <StatsBarList stats={stats} />
       </div>
 
       <AbilitiesList abilities={formattedAbilities} />
@@ -80,13 +92,6 @@ export default function DetailPanel({
           onSelectPokemon={onSelectPokemon} 
         />
       )}
-
-      <DetailNavigation 
-        onPrev={onPrev} 
-        onNext={onNext} 
-        hasPrev={hasPrev} 
-        hasNext={hasNext} 
-      />
     </div>
   );
 }
